@@ -7,8 +7,7 @@ of technical indicators, a persistent watchlist, and a transparent
 rules-based signal layer. Built as a portfolio project: every component is
 deliberately simple enough to explain line-by-line.
 
-**🔗 Live demo:** _coming soon_ — replace this line with your
-`https://<your-app>.streamlit.app` URL after deploying (see
+**🔗 Live demo:** _coming soon_(see
 [Deployment](#deployment)).
 
 ## Key features
